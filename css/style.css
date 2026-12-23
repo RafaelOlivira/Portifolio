@@ -1,0 +1,67 @@
+/* Tema */
+:root {
+  color-scheme: dark;
+  --fundo: #0b0c0e;
+  --cartao: #141619;
+  --borda: #25282d;
+  --texto: #f4f5f6;
+  --suave: #9da3ac;
+  --destaque: #8ab4ff;
+}
+
+/* Base */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--fundo); color: var(--texto); font: 1.0625rem/1.65 "IBM Plex Sans", system-ui, sans-serif; }
+h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; }
+h2 { font-size: 1.6rem; margin-bottom: 1.5rem; }
+h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+p { max-width: 62ch; }
+p + p { margin-top: 0.75rem; }
+a { color: var(--destaque); text-underline-offset: 0.25em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid var(--destaque); outline-offset: 4px; }
+.pular { position: absolute; left: -999px; }
+.pular:focus { left: 1rem; top: 1rem; z-index: 1; }
+
+/* Estrutura */
+.faixa { max-width: 58rem; margin: 0 auto; padding: 3.5rem 1.25rem; }
+.topo { padding-block: 1.25rem; }
+.topo__nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.5rem 2rem; }
+.topo__nav a { color: var(--suave); text-decoration: none; }
+.topo__nav a:hover { color: var(--texto); }
+
+/* Hero */
+.hero { display: flex; flex-wrap: wrap; align-items: center; gap: 2.5rem; position: relative; isolation: isolate; }
+.hero::after { content: ""; position: absolute; z-index: -1; top: -3rem; right: 0; width: min(18rem, 50%); aspect-ratio: 1; background: url("../img/malha.svg") center / contain no-repeat; opacity: 0.2; }
+.hero__foto { border-radius: 50%; border: 1px solid var(--borda); outline: 6px solid var(--cartao); }
+.hero .faixa__conteudo { flex: 1 1 20rem; }
+.hero h1 { font-size: clamp(2.5rem, 7vw, 4rem); }
+.hero__area { font-size: 1.25rem; color: var(--destaque); margin-block: 0.5rem; }
+.hero__frase, .hero__frase + p, footer { color: var(--suave); }
+.selos { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; margin-top: 1.25rem; }
+.selos li { border: 1px solid var(--borda); border-radius: 2rem; padding: 0.2rem 0.9rem; font-size: 0.9rem; }
+
+/* Cartões */
+#projetos .faixa__conteudo, .tec, .contato { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 1rem; }
+.projeto, .tec div, .contato a { background: var(--cartao); border: 1px solid var(--borda); border-radius: 0.9rem; padding: 1.5rem; }
+.projeto { display: flex; flex-direction: column; align-items: flex-start; }
+.projeto__stack { color: var(--suave); font-size: 0.9rem; margin-bottom: 1rem; }
+.projeto a { margin-top: auto; }
+.tec dt { font-weight: 600; }
+.tec dd { color: var(--suave); }
+
+/* Contato */
+.contato { list-style: none; }
+.contato a { display: flex; align-items: center; gap: 1rem; height: 100%; color: var(--suave); text-decoration: none; transition: border-color 0.2s; }
+.contato a:hover { border-color: var(--destaque); }
+.contato strong { display: block; color: var(--texto); }
+.contato svg { flex: none; width: 2.75rem; height: 2.75rem; padding: 0.65rem; border-radius: 0.6rem; background: var(--borda); fill: none; stroke: var(--destaque); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+
+footer { border-top: 1px solid var(--borda); font-size: 0.9rem; }
+footer.faixa { padding-block: 1.5rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+.hero::after { pointer-events: none; }
