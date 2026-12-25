@@ -43,7 +43,7 @@ export default function Hero() {
           </a>
           <figcaption>
             <span>{profile.displayName}</span>
-            <span className="portrait-caption-detail">Back-end / Java</span>
+            <span className="portrait-caption-detail">Back-end / Java | Python</span>
           </figcaption>
         </figure>
       </div>
