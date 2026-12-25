@@ -19,7 +19,7 @@ export default function Hero() {
             <a className="hero-button hero-button-primary" href="#projetos">
               Ver projetos <span aria-hidden="true">↓</span>
             </a>
-            <a className="hero-button hero-button-secondary" href={socialLinks.github} target='_blank'>
+            <a className="hero-button hero-button-secondary" href={socialLinks.github} target="_blank" rel="noopener noreferrer">
               GitHub <span aria-hidden="true">↗</span>
             </a>
           </div>

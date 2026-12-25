@@ -8,11 +8,11 @@ A interface segue a direção **Developer Editorial**: composição assimétrica
 
 Pré-requisito: uma versão do Node.js compatível com o Vite instalado e npm. O projeto foi validado com Node.js 24.
 
-Como este projeto está em uma subpasta do repositório:
+Execute os comandos na raiz do repositório:
 
 ```bash
 git clone https://github.com/RafaelOlivira/Portifolio.git
-cd Portifolio/Portifolio-rafael-02
+cd Portifolio
 npm ci
 npm run dev
 ```
@@ -29,7 +29,7 @@ No PowerShell com execução de scripts restrita, use `npm.cmd` no lugar de `npm
 ## Estrutura
 
 ```text
-Portifolio-rafael-02/
+Portifolio/
 ├── public/images/       # Fotografias e recursos estáticos
 ├── src/
 │   ├── components/     # Seções e componentes reutilizáveis
@@ -87,7 +87,7 @@ Para validar alterações futuras, execute `npm run build` e revise a aplicaçã
 
 ## Publicação do site
 
-O workflow `.github/workflows/deploy-pages.yml`, na raiz do repositório, instala as dependências, executa o build desta subpasta e publica `dist/` no GitHub Pages a cada atualização da branch `main`.
+O workflow `.github/workflows/deploy-pages.yml`, na raiz do repositório, instala as dependências, executa o build na raiz e publica `dist/` no GitHub Pages quando os arquivos da aplicação são atualizados na branch `main`.
 
 1. No repositório, acesse **Settings → Pages**.
 2. Em **Build and deployment → Source**, selecione **GitHub Actions**.
