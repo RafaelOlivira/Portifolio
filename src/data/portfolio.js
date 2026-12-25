@@ -5,8 +5,8 @@ export const profile = {
   objective: 'Estágio em Desenvolvimento Back-end.',
   email: 'rafaeloliveirahttp@gmail.com',
   location: {
-    city: 'Mauá',
     state: 'São Paulo',
+    country: "Brasil"
   },
 };
 

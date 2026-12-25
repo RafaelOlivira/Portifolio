@@ -5,7 +5,7 @@ export default function Hero() {
     <section className="intro" id="inicio" aria-labelledby="intro-title">
       <div className="intro-meta">
         <span>Portfólio / Desenvolvimento</span>
-        <span>{profile.location.city}, {profile.location.state}</span>
+        <span>{profile.location.country}, {profile.location.state}</span>
       </div>
       <div className="hero-grid">
         <div className="hero-copy">
