@@ -87,7 +87,14 @@ Para validar alterações futuras, execute `npm run build` e revise a aplicaçã
 
 ## Publicação do site
 
-O envio ao GitHub disponibiliza o código-fonte. Para hospedar o site, configure a plataforma de hospedagem com a pasta raiz `Portifolio-rafael-02`, comando de build `npm run build` e diretório de saída `dist`.
+O workflow `.github/workflows/deploy-pages.yml`, na raiz do repositório, instala as dependências, executa o build desta subpasta e publica `dist/` no GitHub Pages a cada atualização da branch `main`.
+
+1. No repositório, acesse **Settings → Pages**.
+2. Em **Build and deployment → Source**, selecione **GitHub Actions**.
+3. Na aba **Actions**, abra **Publicar portfolio no GitHub Pages** e execute **Run workflow** se necessário.
+4. Após a conclusão, acesse https://rafaelolivira.github.io/Portifolio/.
+
+O Vite utiliza `base: '/Portifolio/'`. A fotografia respeita esse caminho para carregar corretamente no Pages. Se o repositório mudar de nome ou passar a usar um domínio próprio, revise a configuração `base`.
 
 ## Contato
 

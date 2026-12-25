@@ -26,7 +26,7 @@ export default function Hero() {
         </div>
         <figure className="hero-portrait">
           <img
-            src="/images/foto-perfil-melhorada.png"
+            src={`${import.meta.env.BASE_URL}images/foto-perfil-melhorada.png`}
             alt="Retrato de Rafael Oliveira"
             width={400}
             height={400}
