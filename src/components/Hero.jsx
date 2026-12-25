@@ -25,14 +25,22 @@ export default function Hero() {
           </div>
         </div>
         <figure className="hero-portrait">
-          <img
-            src={`${import.meta.env.BASE_URL}images/foto-perfil-melhorada.png`}
-            alt="Retrato de Rafael Oliveira"
-            width={400}
-            height={400}
-            fetchPriority="high"
-            decoding="async"
-          />
+          <a
+            href={socialLinks.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn de Rafael Oliveira (abre em nova aba)"
+            style={{ display: 'block', borderRadius: '50%' }}
+          >
+            <img
+              src={`${import.meta.env.BASE_URL}images/foto-perfil-melhorada.png`}
+              alt="Retrato de Rafael Oliveira"
+              width={400}
+              height={400}
+              fetchPriority="high"
+              decoding="async"
+            />
+          </a>
           <figcaption>
             <span>{profile.displayName}</span>
             <span className="portrait-caption-detail">Back-end / Java</span>
